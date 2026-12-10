@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/linamesrati"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:Lina.mesrati@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/LinaMosrati/portfolioLinaMosrati"><img src="https://img.shields.io/badge/Portfolio-e8a87c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://linamosrati.github.io/portfolioLinaMosrati/"><img src="https://img.shields.io/badge/Portfolio-e8a87c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ---
