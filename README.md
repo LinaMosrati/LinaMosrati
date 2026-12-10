@@ -61,6 +61,8 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| 🤝 **CoCraftSpace** · *team project, private* | AI collaborative platform connecting designers and makers: role-based dashboards, automated profile completion, and a recommendation engine powered by vector search and local LLMs | Next.js · React · Express · Keycloak · Docker |
+| 🔎 [**Lost & Found**](https://github.com/AmenKaabachi/lost-and-found) · *team project* | Campus platform to report and recover lost items. I built the admin module: moderation (flagged items, duplicates, bulk actions), real-time admin dashboard (SSE), reports, statistics & export, FR/EN localization | Node.js · Express · MongoDB · Zod · JWT |
 | 🎫 [**Automatic Ticket Assignment**](https://github.com/LinaMosrati/Affectation-automatique-tickets) | ML engine that trains on ticket history and assigns incoming support tickets to the best-suited developer, with concurrent processing | Python · scikit-learn |
 | 📅 [**Smart Scheduler**](https://github.com/LinaMosrati/SmartScheduler) | Full-stack scheduling application, containerized with Docker Compose | Angular · Node.js · Express · Docker |
 | 🛡️ [**Errors Management with Zod**](https://github.com/LinaMosrati/Errors-Management-with-ZOD) | REST API with centralized error handling, schema validation, JWT auth and structured logging | Node.js · Express · Zod · MongoDB |
