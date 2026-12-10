@@ -15,7 +15,7 @@
 - 🎓 Bachelor in Information Systems from **ISET Radès**, with an **Erasmus+** semester at ESTCB (Portugal)
 - 💼 Former intern at **ZETEAM** (AI in SaaS ticket management) and **AMEN BANK** (training management platform)
 - 🤖 Interested in resilient backends, clean interfaces, and applying **machine learning** to real business problems
-- 🌍 Languages: Arabic · French · English
+- 🌍 Languages: Arabic · French · English · German · Portuguese 
 - 📫 Open to internships, freelance projects and collaborations
 
 ---
